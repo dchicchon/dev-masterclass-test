@@ -58,7 +58,7 @@ class LoanApplication(models.Model):
     #       you a fresh draft to work from, not a second loan that claims to
     #       be approved. copy=False makes Odoo fall back to the default
     #       instead of carrying the value over.
-    state = fields.state(
+    state = fields.Selection(
         selection=[
             ("draft", "Draft"), 
             ("sent", "Sent"), 
