@@ -59,7 +59,9 @@
     #     "views/loan_application_tag_views.xml",             2.08
     #     "views/loan_application_document_type_views.xml",   2.08
     #     "views/kawiil_financing_menu.xml",                  2.05
-    "data": [],
+    "data": [
+        "views/kawiil_finanicing_menu.xml"
+    ],
     # Sample records, loaded only when a database is created with demo data.
     #
     # TODO: same rule as above — one line per assignment, inserted in order.
