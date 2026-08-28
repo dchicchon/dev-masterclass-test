@@ -60,8 +60,8 @@
     #     "views/loan_application_document_type_views.xml",   2.08
     #     "views/kawiil_financing_menu.xml",                  2.05
     "data": [
-        "views/kawiil_financing_menu.xml",
-        "views/loan_application_views.xml"
+        "views/loan_application_views.xml",
+        "views/kawiil_financing_menu.xml"
     ],
     # Sample records, loaded only when a database is created with demo data.
     #
