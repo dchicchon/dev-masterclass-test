@@ -67,7 +67,9 @@
     # tags that already exist:
     #     "demo/config_demo.xml",   2.08
     #     "demo/loan_demo.xml",     2.04
-    "demo": [],
+    "demo": [
+        "demo/loan_demo.xml"
+    ],
     # True gives the module its own top-level menu and makes it show up as an
     # app. False would make it a technical module that only extends others.
     "application": True,
