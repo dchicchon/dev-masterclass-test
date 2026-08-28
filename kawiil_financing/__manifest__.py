@@ -17,7 +17,7 @@
 {
     # The app title in the Apps list. This is the text you search for when you
     # install the module.
-    "name": "TODO",
+    "name": "asdf",
     # One line saying what the module does, shown under the title.
     "summary": "TODO",
     # Where the app is filed in the Apps list. Odoo splits this on "/", so
