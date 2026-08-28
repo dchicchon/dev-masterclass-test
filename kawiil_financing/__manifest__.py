@@ -17,7 +17,7 @@
 {
     # The app title in the Apps list. This is the text you search for when you
     # install the module.
-    "name": "asdf",
+    "name": "dannytest123",
     # One line saying what the module does, shown under the title.
     "summary": "TODO",
     # Where the app is filed in the Apps list. Odoo splits this on "/", so
@@ -36,7 +36,7 @@
     # TODO (assignment 2.03): this module starts linking to products, so swap
     # this for the "product" module. Drop "base" when you do — product already
     # depends on it, and Odoo installs the whole chain for you.
-    "depends": ["base"],
+    "depends": ["product"],
     # Odoo Proprietary License, the default for custom customer work.
     "license": "OPL-1",
     # XML and CSV files Odoo loads on install, in the order you list them.
